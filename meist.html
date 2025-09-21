@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="et">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bootstrapi juhend">
+  <meta name="author" content="">
+  <title>Bootstrap 5 juhend</title>
+  <!--Bootstrap CSS-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!--Bootstrap ikoonid-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!--minu CSS-->
+  <link rel="stylesheet" href="custom.css">
+</head>
+
+<body>
+<!-- Navigatsioon -->
+  <nav class="navbar navbar-expand-lg bg-dark py-3 fixed-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand me-5" href="#">Bootstrap 5</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+     
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Naised</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Mehed</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Kingad</a></li>
+              <li><a class="dropdown-item" href="#">Saapad</a></li>
+            </ul>
+          </li>
+        </ul>
+       
+		<!--Otsi vorm -->
+        <form class="d-flex me-1">
+          <div class="input-group">
+            <div class="input-group-text"><span class="bi bi-search mb-2"></span></div>
+            <input class="form-control" type="search" placeholder="Otsi" aria-label="Search">
+          </div>
+        </form>
+      </div>
+      <div class="float-end">
+       
+	   <!--Login ikoon-->
+        <button class="btn btn-link text-light" type="submit"><span class="bi bi-person"></span></button>
+        
+	   <!--Ostukorvi ikoon-->
+        <a class="btn btn-primary" href="ostukorv.html" type="submit"><span class="bi bi-cart3"></span></button></a>
+      
+	  </div>
+    </div>
+  </nav>
+        
+  
+    <!--Meist sisu-->
+    <section class="mt-5">
+        <div class="container">
+        <h2>Meist</h2>
+        <p>Pakume erinevaid jalatsitooteid. Meie valikus on järgnevad tootegrupid koos mudelite arvuga:</p>
+
+    <!--Meist list-->
+    <ol class="list-group list-group-numbered">
+  <li class="list-group-item d-flex justify-content-between align-items-start">
+    <div class="ms-2 me-auto">
+      <div class="fw-bold">Vabaajajalatsid</div>
+      Populaarsemad brändid Adidas, Nike, Converse, Vans
+    </div>
+    <span class="badge text-bg-primary rounded-pill">1445</span>
+  </li>
+  <li class="list-group-item d-flex justify-content-between align-items-start">
+    <div class="ms-2 me-auto">
+      <div class="fw-bold">Saapad</div>
+      Populaarsemad brändid Camper, Tamaris, Timberland
+    </div>
+    <span class="badge text-bg-primary rounded-pill">988</span>
+  </li>
+  <li class="list-group-item d-flex justify-content-between align-items-start">
+    <div class="ms-2 me-auto">
+      <div class="fw-bold">Lastejalatsid</div>
+      Populaarsemad brändid Reima, Viking 
+    </div>
+    <span class="badge text-bg-primary rounded-pill">558</span>
+  </li>
+</ol>
+<br>
+
+    <!--Meist edetabel-->
+    <h3 class="mt-5">Eesti e-poodide edetabel</h3>
+    <p>Olime eelmisel aastal edukuselt 3. kohal Eesti online jalatsimüüjatest.</p>
+    <div class="table-responsive">
+      <table class="table table-bordered mt-3">
+        <thead class="table-light">
+          <tr>
+            <th>Koht</th>
+            <th>Ettevõte</th>
+            <th>Valdkond</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Weekend OÜ</td>
+            <td>Jalatsid</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Sportland AS</td>
+            <td>Jalatsid</td>
+          </tr>
+          <tr class="table-primary">
+            <td>3</td>
+            <td><strong>Ettevõte OÜ</strong></td>
+            <td>Jalatsid</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Nordic Boots OÜ</td>
+            <td>Saapad</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>TrendStep OÜ</td>
+            <td>Jalatsid</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <br>
+    <nav>
+       <ul class="pagination justify-content-center">
+        <li class="page-item disabled"><a class="page-link" href="#">Eelmine</a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Järgmine</a></li>
+      </ul>
+    </nav>
+  </div>
+</section>
+
+  <!--Tee ise: kujunda siia korrektne jalus - lisa kontaktid ja sotsiaalvõrgustike lingid ikoonidega.-->
+  <footer class="footer bg-light">
+    <div class="container">
+      <h3>Meie andmed</h3>
+      <b><p>Ettevõte OÜ</p> </b>
+      <p>Karjamaa 12</p>
+      <p>10138 Tallinn, Harjumaa</p>
+      <p>Tel: <a href="tel:+37251234567">+372 5174 4967</a> | Email: <a href="mailto:info@ettevote.ee">info@ettevote.eu</a></p>
+    
+      <p>Jälgi meid:</p>
+      <a href="#"><img src="bootstrap/facebook_icon.png" alt="Facebook" class="social_media_icon"></a>
+      <a href="#"><img src="bootstrap/instagram_icon.png" alt="Instagram" class="social_media_icon"></a>
+      <a href="#"><img src="bootstrap/twitter_icon.png" alt="Twitter" class="social_media_icon"></a>
+    </div>
+  </footer>
+
+  <!--Popper.js-->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  
+  <!--Bootstrap.js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+    integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
